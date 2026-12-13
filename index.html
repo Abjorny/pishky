@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Пышечная «Пудра» — пышки в Санкт-Петербурге</title>
+  <meta name="description" content="Пышечная в Санкт-Петербурге: горячие пышки с сахарной пудрой, кофе с молоком и атмосфера старого Ленинграда.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Rubik:wght@500;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <a class="logo" href="#home" aria-label="Пышечная «Пудра», на главную">
+    <!-- адаптивная SVG-иконка -->
+    <svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true">
+      <circle cx="24" cy="24" r="21" fill="#E8B76A"/>
+      <circle cx="24" cy="24" r="17" fill="#fff"/>
+      <circle cx="24" cy="24" r="6" fill="#1F2A44"/>
+      <circle cx="14" cy="18" r="1.6" fill="#CFE0EE"/><circle cx="33" cy="15" r="1.6" fill="#CFE0EE"/>
+      <circle cx="35" cy="31" r="1.6" fill="#CFE0EE"/><circle cx="16" cy="33" r="1.6" fill="#CFE0EE"/>
+    </svg>
+    <span>Пудра</span>
+  </a>
+  <button class="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="menu">
+    <span></span><span></span><span></span>
+  </button>
+  <nav id="menu" class="nav" aria-label="Главное меню">
+    <a href="#home">Главная</a>
+    <a href="#about">О нас</a>
+    <a href="#gallery">Галерея</a>
+    <a href="#contacts">Контакты</a>
+  </nav>
+</header>
+
+<main>
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h1>Пышки, как в детстве на Невском</h1>
+      <p>Горячие, в облаке сахарной пудры. Берите бумажный пакетик, кофе с молоком и идите гулять по Петербургу.</p>
+      <a class="btn" href="#contacts">Как нас найти</a>
+    </div>
+    <div class="hero-art">
+      <img src="images/pyshka-sugar.svg" alt="Пышка с сахарной пудрой" width="300" height="300">
+    </div>
+  </section>
+
+  <section id="about" class="section about">
+    <h2>О нас</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>Мы жарим пышки по старому ленинградскому рецепту: тесто на кефире, кипящее масло и много сахарной пудры. Каждую партию делаем маленькой, чтобы к вам пышка попадала прямо из фритюра, пока она хрустит снаружи и мягкая внутри.</p>
+        <p>В пышечной всегда пахнет ванилью и свежим кофе. Мы открываемся в восемь утра, чтобы вы успели на завтрак перед работой, и работаем допоздна для тех, кто возвращается с белых ночей. Приходите погреться в дождливый день: у нас тепло, а кофе наливают в толстые белые чашки.</p>
+        <p>Пышки считаем не десертом, а частью городской жизни, поэтому цены оставляем честными.</p>
+      </div>
+      <figure class="photo">
+        <!-- ВАШЕ ФОТО: положите файл images/my-photo.jpg -->
+        <img src="images/my-photo.jpg" alt="Основатель пышечной" width="400" height="500" id="myPhoto">
+        <div class="photo-placeholder" id="photoPlaceholder" hidden>
+          <span>Здесь будет ваше фото</span>
+          <small>Сохраните файл как images/my-photo.jpg</small>
+        </div>
+        <figcaption>Наша пышечная на открытии</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="gallery" class="section gallery-section">
+    <h2>Наши пышки</h2>
+    <div class="gallery">
+      <figure><img src="images/pyshka-sugar.svg" alt="Классическая пышка с сахарной пудрой" loading="lazy"><figcaption>Классическая с пудрой</figcaption></figure>
+      <figure><img src="images/pyshka-choco.svg" alt="Пышка с шоколадной глазурью" loading="lazy"><figcaption>С шоколадной глазурью</figcaption></figure>
+      <figure><img src="images/pyshka-berry.svg" alt="Пышка с малиновой глазурью" loading="lazy"><figcaption>С малиновой глазурью</figcaption></figure>
+      <figure><img src="images/pyshka-cinnamon.svg" alt="Пышка с корицей" loading="lazy"><figcaption>С корицей и сахаром</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="contacts" class="section contacts">
+    <h2>Контакты</h2>
+    <div class="contacts-grid">
+      <div class="contacts-info">
+        <p>Санкт-Петербург, ул. Большая Конюшенная, 1<br>Ежедневно с 8:00 до 22:00</p>
+        <p>Ждём ваших вопросов и заказов на большие компании. Ответим в течение дня.</p>
+      </div>
+      <form id="feedbackForm" novalidate>
+        <label for="name">Имя</label>
+        <input type="text" id="name" name="name" autocomplete="name" required>
+        <span class="error" data-for="name"></span>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" autocomplete="email" required>
+        <span class="error" data-for="email"></span>
+
+        <label for="message">Сообщение</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+        <span class="error" data-for="message"></span>
+
+        <button class="btn" type="submit">Отправить сообщение</button>
+        <p class="form-ok" id="formOk" role="status" hidden>Спасибо! Сообщение отправлено.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div>
+      <p><a href="tel:+79991234567">+7 (999) 123-45-67</a></p>
+      <p><a href="mailto:example@mail.ru">example@mail.ru</a></p>
+    </div>
+    <div class="social">
+      <a href="https://vk.ru/club74224 target="_blank" rel="noopener" aria-label="ВКонтакте">
+        <svg viewBox="0 0 48 48" width="28" height="28" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#0077FF"/><path fill="#fff" d="M25.5 33.5c-9.4 0-14.8-6.4-15-17h4.7c.2 7.8 3.600 11.100 6.300 11.800V16.500h4.400v6.700c2.700-.3 5.500-3.400 6.400-6.700h4.400c-.7 4.100-3.800 7.200-6 8.400 2.200 1 5.700 3.700 7 8.600h-4.800c-1-3.200-3.500-5.600-7-6v6z"/></svg>
+      </a>
+      <a href="https://max.ru/club225897605/AaGHv5QVVRU" target="_blank" rel="noopener" aria-label="MAX">
+        <svg viewBox="0 0 48 48" width="28" height="28" aria-hidden="true"><defs><linearGradient id="mx" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2AA8FF"/><stop offset="1" stop-color="#7A3CFF"/></linearGradient></defs><rect width="48" height="48" rx="14" fill="url(#mx)"/><path fill="#fff" d="M24 11c-7.200 0-13 5.400-13 12.200 0 3.700 1.700 7 4.500 9.200-.1 1.500-.7 3.100-1.800 4.200 2.300.1 4.300-.8 5.700-1.900 1.400.4 2.900.6 4.600.6 7.200 0 13-5.400 13-12.100S31.200 11 24 11zm-6.500 15.500v-6.600h1.800l3.200 4 3.200-4h1.800v6.600h-1.800v-4l-3.200 4-3.200-4v4z"/></svg>
+      </a>
+    </div>
+  </div>
+  <p class="copy">© 2026 Пышечная «Пудра», Санкт-Петербург</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
